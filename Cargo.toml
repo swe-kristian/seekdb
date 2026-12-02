@@ -1,0 +1,40 @@
+[package]
+name = "seekdb"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.83.0"
+description = "A from-scratch full-text search engine: inverted index, block-max WAND top-k, BM25, tiered segments, and a query language"
+license = "Apache-2.0"
+authors = ["Kristian Raymund A. Espedido"]
+repository = "https://github.com/swe-kristian/seekdb"
+keywords = ["search", "full-text", "inverted-index", "bm25"]
+categories = ["database-implementations", "text-processing"]
+readme = "README.md"
+
+[lib]
+name = "seekdb"
+path = "src/lib.rs"
+
+[[bin]]
+name = "seekdb"
+path = "src/main.rs"
+
+[dependencies]
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+libc = "0.2"
+
+[dev-dependencies]
+criterion = "0.5"
+
+[profile.release]
+lto = "thin"
+codegen-units = 1
+
+[profile.bench]
+debug = true
+
+[[bench]]
+name = "micro"
+harness = false
