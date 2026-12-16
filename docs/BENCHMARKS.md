@@ -10,8 +10,8 @@
 | OS | Debian container |
 | Toolchain | Rust 1.83.0 |
 
-The machine is a shared sandbox. Absolute numbers are for comparing this
-project with itself and with the baseline on the same box.
+The benchmark host is shared, so absolute numbers are useful for comparing this
+project with itself and with the baseline on the same machine.
 
 ## Results
 
@@ -36,8 +36,8 @@ cargo run --release -- generate --out /tmp/corpus.jsonl --docs 50000 && cargo ru
 
 ## Caveats
 
-- The sandbox has 2 cores and shared I/O. Absolute numbers are not capacity
-  planning.
+- The host has 2 cores and shared I/O. Treat these results as comparative,
+  not as capacity-planning data.
 - The benchmark uses the default configuration unless stated.
 - External comparisons are noted when they were run; otherwise the gap is
   stated in the limitations.

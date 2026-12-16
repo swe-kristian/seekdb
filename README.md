@@ -35,8 +35,7 @@ Documents are tokenized, labeled with fields, and appended to an in-memory segme
 
 ## Measured results
 
-All numbers were measured on the sandbox used to build this release: 2 CPU
-cores, 4 GB RAM, Linux 5.10. Raw output and the method are in
+All numbers were measured on a 2-core host with 4 GB RAM and Linux 5.10. Raw output and the method are in
 `docs/BENCHMARKS.md`.
 
 | Benchmark | Result |
